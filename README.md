@@ -2,7 +2,7 @@
 
 <h3 align="center">Is your AI feature slow, or giving wrong answers?</h3>
 
-<p align="center">Book 30 minutes. I'll look at it with you and tell you what I'd fix first.</p>
+<p align="center"><a href="mailto:siddhvasudev1402@gmail.com?subject=Paid%20agent%20fix%20via%20GitHub%20profile&amp;body=Please%20use%20made-up%20details.%20Leave%20out%20names%2C%20logs%2C%20recordings%20and%20API%20keys.%0D%0A%0D%0AWhat%20I%20expected%20the%20agent%20to%20do%0D%0A%0D%0AWhat%20happened%20instead%0D%0A%0D%0AStack%20or%20deadline%20%28optional%29%0D%0A"><strong>Email me one example</strong></a> with private details removed. I’ll tell you what I’d check first.</p>
 
 <p align="center">
   <a href="https://cal.com/vasu-devs"><img src="https://img.shields.io/badge/Book_a_30--min_call_→-c6ff2e?style=for-the-badge&logo=googlecalendar&logoColor=0d0d12" alt="Book a 30-min call" height="40" /></a>
