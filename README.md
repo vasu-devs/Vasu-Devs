@@ -11,7 +11,7 @@
 <p align="center">
   <a href="mailto:siddhvasudev1402@gmail.com"><img src="https://img.shields.io/badge/Email-2d4bff?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://x.com/Vasu_Devs"><img src="https://img.shields.io/badge/X-2d4bff?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://www.linkedin.com/in/vasudev-siddh/"><img src="https://img.shields.io/badge/LinkedIn-2d4bff?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/vasu-devs/"><img src="https://img.shields.io/badge/LinkedIn-2d4bff?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.siddhvasudev.com/"><img src="https://img.shields.io/badge/siddhvasudev.com-2d4bff?style=for-the-badge" alt="Website" /></a>
 </p>
 
